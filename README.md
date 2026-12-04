@@ -1,2 +1,3 @@
-# ESE6150_Final_Project_Template
-This is the repository for your final Project in ESE6150
+# ESE 6150 Final Project
+
+This is the repository for your ESE 6150 final project. Read [Instructions.md](Instructions.md), then replace this README with your own.
