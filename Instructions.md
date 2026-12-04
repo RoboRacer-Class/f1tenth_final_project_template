@@ -29,7 +29,7 @@ Late commits after the deadline will not be considered.
 
 - List all team members and include each person's full name and GitHub username. You may also include LinkedIn, a personal website, or an email address if you want
 
-- Include a short demo video or GIF. 10-60 seconds should be enough. The video can be hosted on YouTube, Google Drive, or another service with link sharing enabled
+- Include a short demo video or GIF. 10-60 seconds should be enough. The video can be hosted on YouTube, or another service with link sharing enabled (not Google Drive on your Penn email)
 
 - (Optional) Include a link to your final project report PDF if you make your repository public
 
